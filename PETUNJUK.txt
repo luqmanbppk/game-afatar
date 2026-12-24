@@ -1,0 +1,15 @@
+LAMPU MERAH, LAMPU HIJAU - Latihan Afatar
+Dibuat dengan Generator pada 24/12/2026, 15.58.57
+
+Isi paket: 5 soal, kuota 50 peserta per sesi.
+Kata sandi Pengawas: sesuai yang diisi di generator (tidak tertulis di paket ini).
+
+MOODLE: tambahkan aktivitas Paket SCORM, unggah file zip ini apa adanya.
+GITHUB PAGES: ekstrak zip, unggah semua isinya ke akar repository, aktifkan Settings > Pages.
+
+MODE MAIN SENDIRI: peserta isi nama, pilih avatar dan tingkat kesulitan (Mudah 10 lawan AI, Menengah 15, Sulit 20), lalu langsung bermain. Tidak perlu Pengawas atau internet.
+MODE MAIN BERSAMA TEMAN: Pengawas klik Login Pengawas, lalu tampilkan kode 5 angka. Peserta memilih Main Bersama Teman, memasukkan kode dan nama.
+ATURAN JATUH: pemain yang didorong/ditendang terjatuh 3 detik; masih terjatuh saat Lampu Merah = tertembak.
+Main bersama butuh internet di semua perangkat. Tanpa internet, pilih Mode demo (1 perangkat) untuk uji coba di beberapa tab browser yang sama.
+
+MENGGANTI ASET: timpa file di folder scormcontent dengan nama yang sama (penjaga.png, sound_penjaga.mp3, bgm_waiting.mp3), lalu zip ulang.

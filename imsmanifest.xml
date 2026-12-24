@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="LMLH_65694D5636BF59AB" version="1.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+  <organizations default="ORG_LMLH_65694D5636BF59AB">
+    <organization identifier="ORG_LMLH_65694D5636BF59AB">
+      <title>Lampu Merah, Lampu Hijau - Latihan Afatar</title>
+      <item identifier="ITEM_LMLH_65694D5636BF59AB" identifierref="RES_LMLH_65694D5636BF59AB" isvisible="true">
+        <title>Lampu Merah, Lampu Hijau - Latihan Afatar</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES_LMLH_65694D5636BF59AB" type="webcontent" adlcp:scormtype="sco" href="scormcontent/index.html">
+      <file href="scormcontent/index.html"/>
+      <file href="scormcontent/penjaga.png"/>
+      <file href="scormcontent/sound_penjaga.mp3"/>
+      <file href="scormcontent/bgm_waiting.mp3"/>
+      <file href="index.html"/>
+    </resource>
+  </resources>
+</manifest>
